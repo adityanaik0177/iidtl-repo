@@ -6,8 +6,9 @@ module.exports = {
   init: (httpServer) => {
     io = new Server(httpServer, {
       cors: {
-        origin: [process.env.CLIENT_URL, 'http://localhost:5173', 'http://localhost:5174'],
-        methods: ['GET', 'POST', 'PUT', 'DELETE']
+        origin: true,
+        methods: ['GET', 'POST', 'PUT', 'DELETE'],
+        credentials: true
       }
     });
 
